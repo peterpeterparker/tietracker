@@ -85,7 +85,7 @@
     "prettier-plugin-organize-imports": "^4.3.0",
     "sass": "^1.107.1",
     "typescript": "6.0.3",
-    "vite": "^8.3.5"
+    "vite": "^8.4.4"
   },
   "homepage": "https://tietracker.com",
   "author": "David Dal Busco",
